@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# OS / editor temp
+.DS_Store
+Thumbs.db
+# MS Office lock/temp files
+~$*
+*.tmp
+# 실수로 생성되는 임시 폴더
+새 폴더*/
